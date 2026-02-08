@@ -1,0 +1,90 @@
+@import "./font.css";
+@import "./menu.css";
+
+/* main */
+
+/* first Section */
+.first-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.first-section h1 {
+  font-family: "BricolageGrotesque";
+  font-size: 2.5rem;
+}
+
+.search-box input {
+  border: none;
+  padding: 0.6rem 7rem;
+  border-radius: 5px;
+  background-color: #2f2f49;
+  color: white;
+  outline: none;
+}
+.search-box button {
+  background-color: #2c1b9d;
+  border: none;
+  border-radius: 5px;
+  padding: 0.4rem 1.6rem;
+  cursor: pointer;
+  color: white;
+}
+.main-content{
+  display: grid;
+  grid-template-columns: 42.5rem 1fr;
+  width: 100%;
+  /* justify-items:right; */
+  /* place-items: center; */
+}
+.main-section{
+  display: grid;
+  gap: 0.5rem;
+  justify-content: center;
+}
+.bg-img{
+  width: 38.5rem;
+}
+/* .first-main{
+  height: 30vh;
+  width: 100%;
+  background: url("../../assets/images/bg-today-large.svg") no-repeat center center;
+  background-size: cover;
+  border-radius: 5px;
+  background-position: ;
+} */
+.main-block{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  max-width:42.5rem ;
+  place-items: center;
+  /* gap: 2rem; */
+}
+.block{
+  background-color: #25253F;
+  width: 9rem;
+  height: 5rem;
+  border-radius: 5px;
+}
+.main-forecast{
+  display: grid;
+  grid-template-columns: 1fr  1fr 1fr 1fr 1fr 1fr 1fr;
+  place-items: center;
+  width: 100%;
+}
+.forecast{
+  background-color: #25253F;
+  width: 4.8rem;
+  height: 6rem;
+  border-radius: 8px;
+}
+.extra{
+  width: 60%;
+  height: 70vh;
+  background-color: #25253F;
+  border-radius: 10px;
+}

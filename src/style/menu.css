@@ -1,0 +1,25 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+:root {
+  background-color: #02012b;
+  max-width: 1200px;
+  margin: 0 auto;
+  /* padding: 0 1rem; */
+  color: white;
+}
+
+/* Header */
+.header-nav {
+  height: 50px;
+  /* border: 2px solid red; */
+  display: flex;
+  align-items: center;
+}
+
+.search-box{
+  display: flex;
+  gap: 1rem;
+}

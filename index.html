@@ -2,12 +2,63 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>weather-app</title>
+    <title>Weather App</title>
   </head>
-  <body>
-    <div id="app"></div>
+  <body class="main-body">
+    <header class="header-nav">
+        <div class="logo">
+          <img src="./assets/images/logo.svg" alt="logo">
+        </div>
+        <!-- <div>
+          <select name="" id="">
+            <option value="">UNIT</option>
+          </select>
+        </div> -->
+      </nav>
+    </header>
+    <main id="app">
+      <section class="first-section">
+        <h1>How's the sky looking today ?</h1>
+        <div class="search-box">
+          <input type="text" id="seachInput" placeholder="Search for a place..."/>
+          <button id="search-btn">Search</button>
+        </div>
+      </section>
+      <div class="main-content">
+      <section class="main-section">
+        <div class="first-main">
+          <img class="bg-img" src="assets/images/bg-today-large.svg" alt="">
+          <!-- <div>
+            <h4>Berlin, Germany</h4>
+            <p>Thuesday, Aug 2025</p>
+          </div>
+          <div>
+            20°
+          </div> -->
+        </div>
+        <div class="main-block">
+          <div class="block block-1"></div>
+          <div class="block block-2"></div>
+          <div class="block block-3"></div>
+          <div class="block block-4"></div>
+        </div>
+        <div>
+          <h4>Daily forecast</h4>
+          <div class="main-forecast">
+            <div class="forecast forecast-1"></div>
+            <div class="forecast forecast-2"></div>
+            <div class="forecast forecast-3"></div>
+            <div class="forecast forecast-4"></div>
+            <div class="forecast forecast-5"></div>
+            <div class="forecast forecast-6"></div>
+            <div class="forecast forecast-7"></div>
+          </div>
+        </div>
+      </section>
+      <aside class="extra"></aside>
+      </div>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
