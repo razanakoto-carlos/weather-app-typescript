@@ -47,22 +47,59 @@
   justify-content: center;
 }
 .bg-img{
+  display: block;
   width: 38.5rem;
+
 }
-/* .first-main{
-  height: 30vh;
+#locationName{
+  font-family: 'DMSans';
+  font-weight: bold;
+}
+#locationDate{
+  font-family: 'DMSans';
+}
+
+.first-main{
+  position: relative;
+  width: fit-content;
+}
+.content-word{
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  background: url("../../assets/images/bg-today-large.svg") no-repeat center center;
-  background-size: cover;
-  border-radius: 5px;
-  background-position: ;
-} */
+  height: 100%;
+
+  display:flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3.5rem;
+  box-sizing: border-box;
+}
+.location{
+  display: block;
+  top: 2rem;
+  margin-top: 2rem;
+  margin-left: -2rem;
+}
+.location h4{
+ margin-bottom: 0.5rem;
+}
+.temperature{
+  color: white;
+  font-size: 6rem;
+  font-size: bold;
+  font-family: 'BricolageGrotesque';
+  font-style: italic;
+}
+
+
 .main-block{
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr;
   max-width:42.5rem ;
   place-items: center;
-  /* gap: 2rem; */
+ margin-top: 0.8rem;
 }
 .block{
   background-color: #25253F;
