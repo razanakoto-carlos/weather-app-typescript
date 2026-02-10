@@ -34,12 +34,8 @@
   cursor: pointer;
   color: white;
 }
-.main-content{
-  display: grid;
-  grid-template-columns: 42.5rem 1fr;
-  width: 100%;
-  /* justify-items:right; */
-  /* place-items: center; */
+.search-box button:hover, .search-box button:focus {
+  background-color: #2a1a8f;
 }
 .main-section{
   display: grid;
@@ -87,7 +83,7 @@
 }
 .temperature{
   color: white;
-  font-size: 6rem;
+  font-size: 5rem;
   font-size: bold;
   font-family: 'BricolageGrotesque';
   font-style: italic;
@@ -96,7 +92,7 @@
 
 .main-block{
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-columns: repeat(4, 1fr);
   max-width:42.5rem ;
   place-items: center;
  margin-top: 0.8rem;
@@ -107,9 +103,26 @@
   height: 5rem;
   border-radius: 5px;
 }
+.block{
+  align-content: center;
+  /* text-align: center; */
+  padding-left: 2rem;
+}
+.block h5 {
+color: rgb(212, 208, 208);
+font-family:'DMSans' ;
+font-weight: 500;
+}
+.block p {
+  margin-top: 0.5rem;
+color: rgb(255, 255, 255);
+font-family:'DMSans' ;
+font-size: 1.4rem;
+}
+
 .main-forecast{
   display: grid;
-  grid-template-columns: 1fr  1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-columns:repeat(7, 1fr);
   place-items: center;
   width: 100%;
 }
@@ -118,10 +131,66 @@
   width: 4.8rem;
   height: 6rem;
   border-radius: 8px;
+  text-align: center;
 }
+.forecast h5{
+  font-family: 'DMSans';
+  color: rgb(219, 217, 217);
+}
+.forecast div{
+  display: flex;
+  justify-content: space-around;
+ font-family: 'DMSans';
+ font-size: 0.8rem;
+}
+.forecast img{
+  width: 3rem;
+}
+
 .extra{
   width: 60%;
   height: 70vh;
   background-color: #25253F;
   border-radius: 10px;
+}
+
+.imgCode_1{
+  width: 4rem;
+}
+
+.flexImg{
+  display: flex;
+  text-align: center;
+  align-items: center;
+}
+.error{
+  display: grid;
+  grid-template-rows: 1fr;
+  place-items: center;
+  gap: 1rem;
+}
+.error h4{
+  font-family: "BricolageGrotesque";
+  font-size: 2.5rem;
+}
+.error p{
+  font-family: "BricolageGrotesque";
+  font-size: 0.8rem;
+  color: gray;
+}
+.btnRetry{
+  display: flex;
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  place-items: center;
+  background-color: #25253F;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.error{
+  display: none;
 }

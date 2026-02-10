@@ -10,14 +10,15 @@
         <div class="logo">
           <img src="./assets/images/logo.svg" alt="logo">
         </div>
-        <!-- <div>
-          <select name="" id="">
-            <option value="">UNIT</option>
-          </select>
-        </div> -->
       </nav>
     </header>
     <main id="app">
+    <div class="error">
+        <img src="assets/images/icon-error.svg" alt="error">
+        <h4>Something went wrong</h4>
+        <p>We couldn't connect to the server (API error).Please try again in a few moments</p>
+          <button class="btnRetry"><img class="retry" src="./assets/images/icon-retry.svg" alt="retry">Retry</button>
+    </div>
       <section class="first-section">
         <h1>How's the sky looking today ?</h1>
         <div class="search-box">
@@ -25,6 +26,7 @@
           <button id="search-btn">Search</button>
         </div>
       </section>
+      </div>
       <div class="main-content">
       <section class="main-section">
         <div class="first-main">
@@ -34,31 +36,46 @@
             <h4 id="locationName"></h4>
             <p id="locationDate"></p>
           </div>
-          <div class="temperature" id="temperature">
+          <div class="flexImg">   
+            <img class="imgCode_1" id="codeImg" src="" alt="">
+            <p class="temperature" id="temperature"></p>
           </div>
         </div>
         <div class="main-block">
-          <div class="block block-1"></div>
-          <div class="block block-2"></div>
-          <div class="block block-3"></div>
-          <div class="block block-4"></div>
+          <div class="block block-1">
+            <h5>Feels Like</h5>
+            <p id="block_1">-</p>
+          </div>
+          <div class="block block-2">
+            <h5>Humidity</h5>
+            <p id="block_2">-</p>
+          </div>
+          <div class="block block-3">
+            <h5>Wind</h5>
+            <p id="block_3">-</p>
+          </div>
+          <div class="block block-4">
+            <h5>Preciptiation</h5>
+            <p id="block_4">-</p>
+          </div>
         </div>
         <div>
           <h4>Daily forecast</h4>
           <div class="main-forecast">
-            <div class="forecast forecast-1"></div>
-            <div class="forecast forecast-2"></div>
-            <div class="forecast forecast-3"></div>
-            <div class="forecast forecast-4"></div>
-            <div class="forecast forecast-5"></div>
-            <div class="forecast forecast-6"></div>
-            <div class="forecast forecast-7"></div>
+            <div id="forecast_1" class="forecast forecast-1">
+            </div>
+            <div id="forecast_2" class="forecast"></div>
+            <div id="forecast_3" class="forecast"></div>
+            <div id="forecast_4" class="forecast"></div>
+            <div id="forecast_5" class="forecast"></div>
+            <div id="forecast_6" class="forecast"></div>
+            <div id="forecast_7" class="forecast"></div>
           </div>
         </div>
       </section>
-      <aside class="extra"></aside>
       </div>
     </main>
+
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
