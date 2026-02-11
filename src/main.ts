@@ -1,5 +1,3 @@
-import "./style/style.css";
-
 const input = document.getElementById("searchInput") as HTMLInputElement;
 const button = document.getElementById("search-btn") as HTMLButtonElement;
 const locationName = document.getElementById("locationName") as HTMLElement;
